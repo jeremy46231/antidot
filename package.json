@@ -1,0 +1,21 @@
+{
+  "name": "antidot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "antidot": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun run index.ts -v",
+    "install-service": "bun run index.ts --install",
+    "uninstall-service": "bun run index.ts --uninstall"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
